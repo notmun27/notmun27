@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://notmun27.com.tr/sitemap.xml
+Sitemap: https://notmun.com.tr/sitemap.xml
